@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cutline Uploader — Creator YouTube Draft Tool</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 740px; margin: 48px auto; padding: 0 20px; line-height: 1.6; color: #1a1d24; background: #fafbfc; }
+    h1 { margin-bottom: 8px; }
+    .card { background: #fff; border: 1px solid #e2e6ec; border-radius: 12px; padding: 24px; margin-top: 20px; }
+    a { color: #0969da; }
+    footer { margin-top: 36px; font-size: 0.9rem; color: #57606a; }
+  </style>
+</head>
+<body>
+  <h1>Cutline Uploader</h1>
+  <p>Personal desktop workflow tool for uploading original animated Roblox Shorts to our creator YouTube channel as <strong>Private</strong> drafts for manual review before publishing.</p>
+
+  <div class="card">
+    <h2>What This Application Does</h2>
+    <ul>
+      <li>Authenticates strictly with the channel owner's Google account via OAuth 2.0 (<code>youtube.upload</code> scope only).</li>
+      <li>Uploads creator-owned MP4 Shorts locally from the creator's workstation directly to the channel's <strong>Private</strong> draft queue with title, description, tags, and category metadata.</li>
+      <li>Maintains a local deduplication ledger so no video is ever uploaded twice.</li>
+      <li>All publishing, thumbnail selection, and scheduling decisions are reviewed and confirmed manually inside YouTube Studio.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Policies &amp; Compliance</h2>
+    <ul>
+      <li><a href="./privacy.html">Privacy Policy</a></li>
+      <li><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Terms of Service</a></li>
+      <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
+    </ul>
+  </div>
+
+  <footer>
+    Cutline Uploader uses YouTube API Services. Contact: <span id="contact-email">bloxingvid@gmail.com</span>
+  </footer>
+</body>
+</html>
